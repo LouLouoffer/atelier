@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Pariss Bead Atelier</title>
-<meta name="description" content="Pariss 手串工坊 · 纽约。自己挑石头串一条水晶手串，也可以按印占、八字或星盘选石。">
+<meta name="description" content="Pariss Bead Atelier · New York. Pick your own stones and string a crystal bracelet, or choose them by Vedic, Bazi or Western astrology.">
 <style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 </head>
 <body>
@@ -551,7 +551,7 @@ function hash(s){let h=2166136261;for(const ch of s){h^=ch.charCodeAt(0);h=Math.
 function mk(w,h){const c=document.createElement('canvas');c.width=Math.max(1,Math.round(w));c.height=Math.max(1,Math.round(h??w));return c}
 function rgba(hex,a){const n=parseInt(hex.slice(1),16);return `rgba(${n>>16&255},${n>>8&255},${n&255},${a})`}
 const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-let lang=store.get('pv_lang','zh');
+let lang=store.get('pv_lang','en');
 const T=(zh,en)=>lang==='zh'?zh:en;
 
 /* ---------- stones ---------- */
@@ -951,7 +951,7 @@ const PRESETS=[
   seq:['amethyst','silver','clear','silver','frostlilac','silver','amethyst','clear','amethyst','silver','flowerL','drop','flowerL','silver','clear','frostlilac','silver','amethyst','clear']},
  {zh:'山涧 · 溪石',en:'Mountain stream',pz:'溪水冲过的石头，颜色都是湿的。',pe:'Stones from a stream, still wet with colour.',dz:'海蓝宝碎石 · 白水晶圆珠 · 白水晶柱 · 银色 T 扣',de:'Aquamarine chips, clear quartz rounds, a quartz point, a silver toggle',img:'stream',tray:'walnut',mm:10,
   seq:['lapis','aqua','lapis','silver','labra','frostblue','lapis','phantom','silver','obsidian','aqua','lapis','prehnite','silver','lapis','celestite','labra','lapis']},
- {zh:'原矿 · 清冷',en:'Raw crystal',pz:'没怎么打磨，留着原来的棱角。',pe:'Barely polished. The edges are left as they were.',dz:'白水晶 · 淡水珍珠 · 银色 T 扣',de:'Clear quartz, freshwater pearls, a silver toggle',img:'raw',tray:'glaze',mm:12,
+ {zh:'原矿 · 清冷',en:'Raw crystal',pz:'一颗一颗切出来的光，冷得很干净。',pe:'Every facet cut to catch the light. Cold, and very clean.',dz:'白水晶 · 淡水珍珠 · 银色 T 扣',de:'Clear quartz, freshwater pearls, a silver toggle',img:'raw',tray:'glaze',mm:12,
   seq:['block','silver','clear','silver','block','silver','silk','silver','block','silver','clear','silver','tassel','block','silver','smoky','silver','clear','silver']}
 ];
 const presetItems=p=>p.seq.map(id=>({st:id,mm:mmFor(BY[id],p.mm)}));
